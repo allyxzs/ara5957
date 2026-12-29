@@ -1,0 +1,10 @@
+name: ara5957
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Beekeeping & Pollinators Chronicler — Apiary diary by season (ARA 5957, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5957:
+    main: src/main.cr
