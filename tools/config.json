@@ -1,0 +1,33 @@
+{
+ "n": 5957,
+ "name": "Beekeeping & Pollinators Chronicler",
+ "function": "Apiary diary by season",
+ "palette": "#e9ff70",
+ "layout": "field",
+ "port": 59570,
+ "defaults": [
+  46.0,
+  11.5,
+  3.0,
+  7.0
+ ],
+ "result": [
+  34.5,
+  4.93,
+  32.5,
+  25.0
+ ],
+ "inputs": [
+  "Field events to record (hive tasks)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 18 L92 36 V74 L60 102 L28 74 V36 Z\" fill=\"none\" stroke=\"#e9ff70\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M28 55 h64 M44 36 v38 M76 36 v38\" stroke=\"#e9ff70\" stroke-width=\"4\"/></svg>"
+}
